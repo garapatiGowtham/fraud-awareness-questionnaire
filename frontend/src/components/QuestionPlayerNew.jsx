@@ -23,7 +23,7 @@ const QuestionPlayerNew = ({
   
   const tts = useTTS(language);
   const recognitionRef = useRef(null);
-  const matchThreshold = 90; // 90% match required for completion
+  const matchThreshold = 100; // 100% match required for completion
 
   const texts = {
     telugu: {
@@ -312,17 +312,17 @@ const QuestionPlayerNew = ({
         </div>
       </div>
 
-      {/* TTS Controls */}
+      {/* TTS Controls - Professional Government Style */}
       {tts.isSupported && (
         <div className="tts-controls" style={{
           display: 'flex',
-          gap: '0.5rem',
+          gap: '0.75rem',
           alignItems: 'center',
-          marginBottom: '1rem',
-          padding: '0.75rem',
-          backgroundColor: 'var(--background-elevated)',
-          borderRadius: '8px',
-          border: '1px solid var(--border-medium)'
+          marginBottom: '1.5rem',
+          padding: '1rem',
+          backgroundColor: '#f9fafb',
+          borderRadius: '6px',
+          border: '1px solid #e5e7eb'
         }}>
           <button
             onClick={playReadingInstruction}
@@ -331,10 +331,15 @@ const QuestionPlayerNew = ({
             style={{
               display: 'flex',
               alignItems: 'center',
-              gap: '0.5rem'
+              gap: '0.5rem',
+              minHeight: '40px',
+              padding: '0.625rem 1.25rem',
+              fontSize: '0.938rem'
             }}
           >
-            <span>🔊</span>
+            <svg width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+              <path d="M11 5L6 9H2v6h4l5 4V5zM19.07 4.93a10 10 0 010 14.14M15.54 8.46a5 5 0 010 7.07" />
+            </svg>
             {tts.isSpeaking ? t.stopSpeaking : t.playInstruction}
           </button>
           
@@ -345,23 +350,28 @@ const QuestionPlayerNew = ({
               style={{
                 display: 'flex',
                 alignItems: 'center',
-                gap: '0.5rem'
+                gap: '0.5rem',
+                minHeight: '40px',
+                padding: '0.625rem 1.25rem',
+                fontSize: '0.938rem'
               }}
             >
-              <span>⏹️</span>
-              Stop
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                <rect x="6" y="6" width="12" height="12" rx="2" />
+              </svg>
+              {language === 'telugu' ? 'ఆపు' : 'Stop'}
             </button>
           )}
 
           {tts.isSpeaking && (
             <div style={{
-              fontSize: '0.9rem',
-              color: 'var(--text-secondary)',
+              fontSize: '0.875rem',
+              color: '#6b7280',
               display: 'flex',
               alignItems: 'center',
-              gap: '0.25rem'
+              gap: '0.5rem'
             }}>
-              <div className="loading-spinner" style={{ width: '12px', height: '12px' }} />
+              <div className="loading-spinner" style={{ width: '14px', height: '14px' }} />
               <span className={language === 'telugu' ? 'telugu-text' : ''}>
                 {language === 'telugu' ? 'మాట్లాడుతోంది...' : 'Speaking...'}
               </span>
@@ -386,29 +396,35 @@ const QuestionPlayerNew = ({
         </div>
       )}
 
-      {/* Reading Instruction Text */}
+      {/* Reading Instruction Text - Professional Government Style */}
       <div style={{
-        padding: '1rem',
-        backgroundColor: 'var(--primary-subtle)',
-        borderRadius: '8px',
+        padding: '1rem 1.25rem',
+        backgroundColor: '#eff6ff',
+        borderRadius: '6px',
         marginBottom: '1.5rem',
-        border: '1px solid var(--primary-border)'
+        border: '1px solid #93c5fd',
+        borderLeft: '4px solid #1e40af'
       }}>
         <div style={{
           display: 'flex',
           alignItems: 'center',
-          gap: '0.5rem',
+          gap: '0.75rem',
           marginBottom: '0.5rem'
         }}>
-          <span style={{ fontSize: '1.2rem' }}>📢</span>
-          <strong className={language === 'telugu' ? 'telugu-text' : ''}>
+          <svg width="20" height="20" fill="none" stroke="#1e40af" strokeWidth="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+          <strong className={language === 'telugu' ? 'telugu-text' : ''} style={{ color: '#1e40af', fontSize: '0.938rem' }}>
             {language === 'telugu' ? 'సూచన' : 'Instruction'}
           </strong>
         </div>
         <p className={language === 'telugu' ? 'telugu-text' : ''} style={{
           margin: 0,
-          fontSize: language === 'telugu' ? '1rem' : '0.95rem',
-          lineHeight: '1.5'
+          fontSize: language === 'telugu' ? '0.938rem' : '0.875rem',
+          lineHeight: '1.6',
+          color: '#374151'
         }}>
           {t.readingInstruction}
         </p>
@@ -429,9 +445,9 @@ const QuestionPlayerNew = ({
         {highlightText(questionText, transcript)}
       </div>
 
-      {/* Reading Controls */}
+      {/* Reading Controls - Professional Government Style */}
       <div style={{ marginTop: '1.5rem' }}>
-        <div style={{ display: 'flex', justifyContent: 'center', gap: '0.75rem' }}>
+        <div style={{ display: 'flex', justifyContent: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
           {!isListening && !isReadingComplete && (
             <button
               onClick={() => {
@@ -439,26 +455,35 @@ const QuestionPlayerNew = ({
                 startListening();
               }}
               style={{
-                backgroundColor: '#3b82f6',
-                color: 'white',
+                backgroundColor: '#1e40af',
+                color: '#ffffff',
                 border: 'none',
-                padding: '0.75rem 1.5rem',
+                padding: '0.875rem 1.75rem',
                 borderRadius: '6px',
-                fontSize: '0.95rem',
-                fontWeight: '500',
+                fontSize: '1rem',
+                fontWeight: '600',
                 cursor: 'pointer',
                 display: 'flex',
                 alignItems: 'center',
-                gap: '0.5rem',
-                boxShadow: '0 1px 3px rgba(0, 0, 0, 0.1)',
-                transition: 'background-color 0.2s ease',
-                fontFamily: language === 'telugu' ? 'Noto Sans Telugu, sans-serif' : 'Inter, sans-serif'
+                gap: '0.625rem',
+                boxShadow: '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
+                transition: 'all 0.15s ease',
+                fontFamily: language === 'telugu' ? 'Noto Sans Telugu, sans-serif' : 'Inter, sans-serif',
+                minHeight: '44px'
               }}
-              onMouseOver={(e) => e.target.style.backgroundColor = '#2563eb'}
-              onMouseOut={(e) => e.target.style.backgroundColor = '#3b82f6'}
+              onMouseOver={(e) => {
+                e.currentTarget.style.backgroundColor = '#1e3a8a';
+                e.currentTarget.style.transform = 'translateY(-1px)';
+                e.currentTarget.style.boxShadow = '0 2px 4px 0 rgba(0, 0, 0, 0.1)';
+              }}
+              onMouseOut={(e) => {
+                e.currentTarget.style.backgroundColor = '#1e40af';
+                e.currentTarget.style.transform = 'translateY(0)';
+                e.currentTarget.style.boxShadow = '0 1px 2px 0 rgba(0, 0, 0, 0.05)';
+              }}
             >
               <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" />
+                <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clipRule="evenodd" />
               </svg>
               {t.startReading}
             </button>
@@ -471,24 +496,33 @@ const QuestionPlayerNew = ({
                   onClick={stopListening}
                   style={{
                     backgroundColor: '#dc2626',
-                    color: 'white',
+                    color: '#ffffff',
                     border: 'none',
-                    padding: '0.75rem 1.5rem',
+                    padding: '0.875rem 1.75rem',
                     borderRadius: '6px',
-                    fontSize: '0.95rem',
-                    fontWeight: '500',
+                    fontSize: '1rem',
+                    fontWeight: '600',
                     cursor: 'pointer',
                     display: 'flex',
                     alignItems: 'center',
-                    gap: '0.5rem',
-                    boxShadow: '0 1px 3px rgba(0, 0, 0, 0.1)',
-                    transition: 'background-color 0.2s ease',
-                    fontFamily: language === 'telugu' ? 'Noto Sans Telugu, sans-serif' : 'Inter, sans-serif'
+                    gap: '0.625rem',
+                    boxShadow: '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
+                    transition: 'all 0.15s ease',
+                    fontFamily: language === 'telugu' ? 'Noto Sans Telugu, sans-serif' : 'Inter, sans-serif',
+                    minHeight: '44px'
                   }}
-                  onMouseOver={(e) => e.target.style.backgroundColor = '#b91c1c'}
-                  onMouseOut={(e) => e.target.style.backgroundColor = '#dc2626'}
+                  onMouseOver={(e) => {
+                    e.currentTarget.style.backgroundColor = '#b91c1c';
+                    e.currentTarget.style.transform = 'translateY(-1px)';
+                    e.currentTarget.style.boxShadow = '0 2px 4px 0 rgba(0, 0, 0, 0.1)';
+                  }}
+                  onMouseOut={(e) => {
+                    e.currentTarget.style.backgroundColor = '#dc2626';
+                    e.currentTarget.style.transform = 'translateY(0)';
+                    e.currentTarget.style.boxShadow = '0 1px 2px 0 rgba(0, 0, 0, 0.05)';
+                  }}
                 >
-                  <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20" style={{ animation: 'pulse 2s infinite' }}>
+                  <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8 7a1 1 0 00-1 1v4a1 1 0 001 1h4a1 1 0 001-1V8a1 1 0 00-1-1H8z" clipRule="evenodd" />
                   </svg>
                   {t.listening}
@@ -497,35 +531,35 @@ const QuestionPlayerNew = ({
               
               {readingProgress > 0 && (
                 <div style={{
-                  backgroundColor: '#f1f5f9',
-                  border: '1px solid #e2e8f0',
+                  backgroundColor: '#f9fafb',
+                  border: '1px solid #e5e7eb',
                   borderRadius: '6px',
-                  padding: '0.75rem'
+                  padding: '0.875rem'
                 }}>
                   <div style={{
                     display: 'flex',
                     justifyContent: 'space-between',
                     alignItems: 'center',
-                    marginBottom: '0.5rem',
-                    fontSize: '0.75rem',
-                    color: '#64748b'
+                    marginBottom: '0.625rem',
+                    fontSize: '0.813rem',
+                    color: '#6b7280'
                   }}>
                     <span style={{ fontFamily: language === 'telugu' ? 'Noto Sans Telugu, sans-serif' : 'Inter, sans-serif' }}>
                       {t.readingProgress}
                     </span>
-                    <span style={{ fontWeight: '600' }}>{readingProgress}%</span>
+                    <span style={{ fontWeight: '600', color: '#111827' }}>{readingProgress}%</span>
                   </div>
                   <div style={{
                     width: '100%',
                     height: '8px',
-                    backgroundColor: '#e2e8f0',
+                    backgroundColor: '#e5e7eb',
                     borderRadius: '4px',
                     overflow: 'hidden'
                   }}>
                     <div style={{
                       width: `${readingProgress}%`,
                       height: '100%',
-                      backgroundColor: '#3b82f6',
+                      backgroundColor: '#1e40af',
                       transition: 'width 0.3s ease'
                     }} />
                   </div>
@@ -541,49 +575,58 @@ const QuestionPlayerNew = ({
                 startListening();
               }}
               style={{
-                backgroundColor: 'white',
+                backgroundColor: '#ffffff',
                 color: '#374151',
                 border: '1px solid #d1d5db',
-                padding: '0.75rem 1.5rem',
+                padding: '0.875rem 1.75rem',
                 borderRadius: '6px',
-                fontSize: '0.95rem',
-                fontWeight: '500',
+                fontSize: '1rem',
+                fontWeight: '600',
                 cursor: 'pointer',
-                boxShadow: '0 1px 3px rgba(0, 0, 0, 0.1)',
-                transition: 'background-color 0.2s ease',
-                fontFamily: language === 'telugu' ? 'Noto Sans Telugu, sans-serif' : 'Inter, sans-serif'
+                boxShadow: '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
+                transition: 'all 0.15s ease',
+                fontFamily: language === 'telugu' ? 'Noto Sans Telugu, sans-serif' : 'Inter, sans-serif',
+                minHeight: '44px'
               }}
-              onMouseOver={(e) => e.target.style.backgroundColor = '#f9fafb'}
-              onMouseOut={(e) => e.target.style.backgroundColor = 'white'}
+              onMouseOver={(e) => {
+                e.currentTarget.style.backgroundColor = '#f9fafb';
+                e.currentTarget.style.transform = 'translateY(-1px)';
+                e.currentTarget.style.boxShadow = '0 2px 4px 0 rgba(0, 0, 0, 0.1)';
+              }}
+              onMouseOut={(e) => {
+                e.currentTarget.style.backgroundColor = '#ffffff';
+                e.currentTarget.style.transform = 'translateY(0)';
+                e.currentTarget.style.boxShadow = '0 1px 2px 0 rgba(0, 0, 0, 0.05)';
+              }}
             >
               {t.readAgain}
             </button>
           )}
         </div>
 
-        {/* Success Message */}
+        {/* Success Message - Professional Government Style */}
         {isReadingComplete && (
           <div style={{
-            backgroundColor: '#f0f9ff',
-            border: '1px solid #bae6fd',
+            backgroundColor: '#f0fdf4',
+            border: '1px solid #86efac',
             borderRadius: '6px',
-            padding: '0.75rem',
+            padding: '0.875rem',
             marginTop: '1rem'
           }}>
             <div style={{
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              gap: '0.5rem'
+              gap: '0.625rem'
             }}>
-              <svg width="20" height="20" fill="#059669" viewBox="0 0 20 20">
+              <svg width="20" height="20" fill="#16a34a" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
               </svg>
               <p style={{
                 margin: 0,
                 fontSize: '0.875rem',
-                color: '#059669',
-                fontWeight: '500',
+                color: '#16a34a',
+                fontWeight: '600',
                 fontFamily: language === 'telugu' ? 'Noto Sans Telugu, sans-serif' : 'Inter, sans-serif'
               }}>
                 {t.readComplete}
@@ -608,17 +651,19 @@ const QuestionPlayerNew = ({
         )}
       </div>
 
-      {/* Reading Requirement Notice */}
+      {/* Reading Requirement Notice - Professional Government Style */}
       {!isReadingComplete && (
         <div style={{
-          padding: '0.75rem',
-          backgroundColor: 'rgba(251, 191, 36, 0.1)',
-          color: '#f59e0b',
-          borderRadius: '8px',
+          padding: '0.875rem',
+          backgroundColor: '#fef3c7',
+          color: '#92400e',
+          borderRadius: '6px',
           marginTop: '1rem',
           marginBottom: '1rem',
-          fontSize: '0.9rem',
-          textAlign: 'center'
+          fontSize: '0.875rem',
+          textAlign: 'center',
+          border: '1px solid #fde68a',
+          fontWeight: '500'
         }}>
           <span className={language === 'telugu' ? 'telugu-text' : ''}>
             {t.readingRequired}
@@ -635,22 +680,26 @@ const QuestionPlayerNew = ({
         showReadingRequirement={!isReadingComplete}
       />
 
-      {/* Reading Complete Confirmation */}
+      {/* Reading Complete Confirmation - Professional Government Style */}
       {isReadingComplete && (
         <div style={{
-          padding: '0.75rem',
-          backgroundColor: 'rgba(74, 222, 128, 0.1)',
-          color: '#22c55e',
-          borderRadius: '8px',
+          padding: '0.875rem',
+          backgroundColor: '#f0fdf4',
+          color: '#16a34a',
+          borderRadius: '6px',
           marginTop: '1rem',
-          fontSize: '0.9rem',
+          fontSize: '0.875rem',
           textAlign: 'center',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          gap: '0.5rem'
+          gap: '0.625rem',
+          border: '1px solid #86efac',
+          fontWeight: '600'
         }}>
-          <span>✅</span>
+          <svg width="18" height="18" fill="#16a34a" viewBox="0 0 20 20">
+            <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
+          </svg>
           <span className={language === 'telugu' ? 'telugu-text' : ''}>
             {language === 'telugu' 
               ? 'చదవడం పూర్తయింది! ఇప్పుడు మీ సమాధానం ఎంచుకోండి.' 
