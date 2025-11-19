@@ -1,0 +1,145 @@
+{
+  "version": "v1.0",
+  "title": "Bank Fraud Awareness Questionnaire",
+  "description": "Bilingual questionnaire to assess fraud awareness and risk level",
+  "lastUpdated": "2024-11-12",
+  "questions": [
+    {
+      "id": "q1",
+      "text": {
+        "telugu": "ఎవరైనా మిమ్మల్ని వెంటనే డబ్బు చెల్లించమని అడుగుతున్నారా?",
+        "english": "Is someone asking you to pay money immediately?"
+      },
+      "weight": 1.0,
+      "category": "urgency"
+    },
+    {
+      "id": "q2",
+      "text": {
+        "telugu": "వారు మీ బ్యాంక్ వివరాలు లేదా పాస్‌వర్డ్ కోరుతున్నారా?",
+        "english": "Are they asking for your bank details or password?"
+      },
+      "weight": 1.0,
+      "category": "personal_info"
+    },
+    {
+      "id": "q3",
+      "text": {
+        "telugu": "వారు ఫోన్‌లో మీ OTP లేదా CVV నంబర్ అడుగుతున్నారా?",
+        "english": "Are they asking for your OTP or CVV number over the phone?"
+      },
+      "weight": 1.0,
+      "category": "security_codes"
+    },
+    {
+      "id": "q4",
+      "text": {
+        "telugu": "వారు మిమ్మల్ని ఏదైనా లింక్ క్లిక్ చేయమని లేదా యాప్ డౌన్‌లోడ్ చేయమని అంటున్నారా?",
+        "english": "Are they asking you to click on any link or download an app?"
+      },
+      "weight": 0.9,
+      "category": "suspicious_links"
+    },
+    {
+      "id": "q5",
+      "text": {
+        "telugu": "కాలర్ తమ గుర్తింపును నిరూపించే విధంగా వివరాలు ఇవ్వగలరా?",
+        "english": "Can the caller provide details to prove their identity?"
+      },
+      "weight": 0.8,
+      "category": "identity_verification"
+    },
+    {
+      "id": "q6",
+      "text": {
+        "telugu": "వారు మీకు అధిక లాభాలు లేదా బహుమతుల గురించి చెబుతున్నారా?",
+        "english": "Are they telling you about high profits or prizes?"
+      },
+      "weight": 0.7,
+      "category": "fake_offers"
+    },
+    {
+      "id": "q7",
+      "text": {
+        "telugu": "వారు మీ కార్డ్ బ్లాక్ అయిందని లేదా ఖాతాలో సమస్య ఉందని అంటున్నారా?",
+        "english": "Are they saying your card is blocked or there's a problem with your account?"
+      },
+      "weight": 0.9,
+      "category": "fake_emergencies"
+    },
+    {
+      "id": "q8",
+      "text": {
+        "telugu": "వారు మిమ్మల్ని ATM కి వెళ్లి ఏదైనా చేయమని అంటున్నారా?",
+        "english": "Are they asking you to go to an ATM and do something?"
+      },
+      "weight": 1.0,
+      "category": "atm_fraud"
+    },
+    {
+      "id": "q9",
+      "text": {
+        "telugu": "వారు గవర్నమెంట్ లేదా బ్యాంక్ నుండి వచ్చినట్లు చెబుతున్నారా?",
+        "english": "Are they claiming to be from the government or bank?"
+      },
+      "weight": 0.6,
+      "category": "impersonation"
+    },
+    {
+      "id": "q10",
+      "text": {
+        "telugu": "వారు మిమ్మల్ని ఎవరితోనూ మాట్లాడకుండా రహస్యంగా ఉండమని అంటున్నారా?",
+        "english": "Are they asking you to keep it secret and not talk to anyone?"
+      },
+      "weight": 0.8,
+      "category": "secrecy"
+    },
+    {
+      "id": "q11",
+      "text": {
+        "telugu": "వారు మీ స్క్రీన్ షేర్ చేయమని లేదా రిమోట్ యాక్సెస్ ఇవ్వమని అంటున్నారా?",
+        "english": "Are they asking you to share your screen or give remote access?"
+      },
+      "weight": 1.0,
+      "category": "remote_access"
+    },
+    {
+      "id": "q12",
+      "text": {
+        "telugu": "వారు మీకు చట్టపరమైన చర్యలు లేదా అరెస్ట్ గురించి బెదిరిస్తున్నారా?",
+        "english": "Are they threatening you with legal action or arrest?"
+      },
+      "weight": 0.9,
+      "category": "threats"
+    }
+  ],
+  "riskLevels": {
+    "low": {
+      "range": "0-33.0",
+      "telugu": "తక్కువ",
+      "english": "Low"
+    },
+    "medium": {
+      "range": "33.01-66.0",
+      "telugu": "మధ్యస్థ",
+      "english": "Medium"
+    },
+    "high": {
+      "range": "66.01-100",
+      "telugu": "ఉన్నత",
+      "english": "High"
+    }
+  },
+  "answerOptions": {
+    "telugu": {
+      "yes": "అవును",
+      "no": "కాదు",
+      "dontKnow": "తెలియదు"
+    },
+    "english": {
+      "yes": "Yes",
+      "no": "No",
+      "dontKnow": "Don't Know"
+    }
+  }
+}

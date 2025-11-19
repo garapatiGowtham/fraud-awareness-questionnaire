@@ -1,0 +1,230 @@
+{
+  "version": "v2.0",
+  "title": "Fraud Awareness Questionnaire",
+  "description": "Bilingual questionnaire to assess fraud awareness and risk level",
+  "lastUpdated": "2025-11-19",
+  "questions": [
+    {
+      "id": 1,
+      "text": {
+        "english": "Has anyone tried to scare you by saying that an arrest warrant has been issued in your name?",
+        "telugu": "మీ పేరుతో అరెస్ట్ వారెంట్ జారీ అయ్యిందని ఎవరైనా భయ పెట్టారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 2,
+      "text": {
+        "english": "Have they threatened that if you don't respond, the arrest order will be executed immediately?",
+        "telugu": "మీరు స్పందించకపోతే వెంటనే అరెస్ట్ ఆర్డర్ అమలవుతుందని బెదిరించారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 3,
+      "text": {
+        "english": "Are they claiming that a non-bailable case has been registered against you?",
+        "telugu": "మీ మీద నాన్ బాయిలబుల్ కేసు నమోదైందని చెబుతున్నారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 4,
+      "text": {
+        "english": "Are they threatening that your case has been forwarded to law enforcement agencies?",
+        "telugu": "మీ కేసు లా ఎన్ఫోర్స్మెంట్ ఏజెన్సీలకు పంపించామని బెదిరిస్తున్నారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 5,
+      "text": {
+        "english": "Have they warned you that this is your last notice before arrest?",
+        "telugu": "అరెస్టుకు ముందు ఇది మీకు చివరి హెచ్చరిక అని బెదిరించారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 6,
+      "text": {
+        "english": "Are they saying that suspicious transactions have been detected in your account?",
+        "telugu": "మీ ఖాతాలో అనుమానాస్పద లావాదేవీలు గుర్తించామని చెబుతున్నారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 7,
+      "text": {
+        "english": "Are they frightening you by claiming that your phone number is linked to criminal activities?",
+        "telugu": "మీ ఫోన్ నెంబర్ క్రిమినల్ కార్యకలాపాలకు లింక్ అయిందని భయపెడుతున్నారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 8,
+      "text": {
+        "english": "Are they telling you that prohibited items like laptops, passports, SIM cards, drugs, etc., being sent abroad by courier have been found under your name at the airport?",
+        "telugu": "లాప్టాప్‌లు, పాస్‌పోర్టులు, సిమ్ కార్డులు లేదా మాదకద్రవ్యాలు మీ పేరుతో ఎయిర్‌పోర్ట్‌లో గుర్తించామని చెబుతున్నారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 9,
+      "text": {
+        "english": "Have they threatened you saying you have accessed prohibited content (such as child pornography)?",
+        "telugu": "మీరు నిషేధిత కంటెంట్‌ను యాక్సెస్ చేశారని బెదిరిస్తున్నారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 10,
+      "text": {
+        "english": "Have they asked whether you personally know the person related to this transaction?",
+        "telugu": "ఈ లావాదేవికి సంబంధిత వ్యక్తిని మీరు వ్యక్తిగతంగా తెలుసా అని అడిగారా?"
+      },
+      "weight": 5,
+      "isFraudIndicator": false
+    },
+    {
+      "id": 11,
+      "text": {
+        "english": "Have they pressured you to transfer money by using terms like \"digital arrest,\" summons, or non-bailable case?",
+        "telugu": "డిజిటల్ అరెస్ట్ పేరిట లేదా నాన్ బాయిలబుల్ కేసు పేరిట మీపై ఒత్తిడి తెచ్చి డబ్బులు పంపమని చెప్పారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 12,
+      "text": {
+        "english": "Have they asked if you are talking to anyone else on the phone?",
+        "telugu": "మీరు ఎవరితోనైనా ఫోన్‌లో మాట్లాడుతున్నారా అని అడిగారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 13,
+      "text": {
+        "english": "Have they claimed to be from CBI, Customs, ED, or Police and frightened you through a video call?",
+        "telugu": "సీబీఐ, కస్టమ్స్, ఈడీ లేదా పోలీస్ అని చెప్పి వీడియో కాల్ చేసి భయపెట్టారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 14,
+      "text": {
+        "english": "Are they forcing you to send money through a link or email?",
+        "telugu": "లింక్ లేదా ఇమెయిల్ ద్వారా డబ్బులు పంపమని ఒత్తిడి చేస్తున్నారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 15,
+      "text": {
+        "english": "Are they scaring you by asking you to close your fixed deposits in banks and transfer the money?",
+        "telugu": "మీ ఫిక్స్డ్ డిపాజిట్లు రద్దు చేసి డబ్బులు పంపమని అంటున్నారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 16,
+      "text": {
+        "english": "Are they threatening you to calculate your annual income and send half of that amount?",
+        "telugu": "మీ ఆదాయ వనరులను లెక్కపెట్టి సగం డబ్బులు పంపమని బెదిరిస్తున్నారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 17,
+      "text": {
+        "english": "Have they asked whether you have ever made a cash deposit into this account in the past?",
+        "telugu": "ఈ ఖాతాకు మీరు గతంలో నగదు చెల్లింపు చేశారా అని అడిగారా?"
+      },
+      "weight": 5,
+      "isFraudIndicator": false
+    },
+    {
+      "id": 18,
+      "text": {
+        "english": "Are they threatening that legal consequences will follow if you do not complete this transaction?",
+        "telugu": "మీరు ఈ లావాదేవీ చేయకపోతే చట్టపరమైన సమస్యలు వస్తాయని బెదిరించారా?"
+      },
+      "weight": 10,
+      "isFraudIndicator": true
+    },
+    {
+      "id": 19,
+      "text": {
+        "english": "Do you know that CBI, ED, Customs, and Police do not arrest anyone through video calls?",
+        "telugu": "సీబీఐ, ఈడీ, కస్టమ్స్ లేదా పోలీస్ వీడియో కాల్ ద్వారా అరెస్టులు చేయరని మీకు తెలుసా?"
+      },
+      "weight": 0,
+      "isFraudIndicator": false,
+      "isAwarenessQuestion": true
+    }
+  ],
+  "scoring": {
+    "weights": {
+      "yes": 10,
+      "no": 0,
+      "dontKnow": 5
+    },
+    "maxScore": 190,
+    "riskLevels": {
+      "low": {
+        "threshold": 30,
+        "color": "green",
+        "telugu": "తక్కువ రిస్క్",
+        "english": "Low Risk"
+      },
+      "medium": {
+        "threshold": 70,
+        "color": "yellow", 
+        "telugu": "మధ్యస్థ రిస్క్",
+        "english": "Medium Risk"
+      },
+      "high": {
+        "threshold": 100,
+        "color": "red",
+        "telugu": "అధిక రిస్క్",
+        "english": "High Risk"
+      }
+    }
+  },
+  "answerOptions": {
+    "telugu": {
+      "yes": "అవును",
+      "no": "కాదు", 
+      "dontKnow": "తెలియదు"
+    },
+    "english": {
+      "yes": "Yes",
+      "no": "No",
+      "dontKnow": "Don't Know"
+    }
+  },
+  "messages": {
+    "fraudHelpline": {
+      "english": "If you suspect any fraud or coercion, please call 1930 immediately.",
+      "telugu": "మీరు ఏదైనా మోసం లేదా బలవంతం అనుమానిస్తే, దయచేసి వెంటనే 1930కు కాల్ చేయండి."
+    },
+    "readInstruction": {
+      "english": "Please read the question below clearly and loudly into the microphone.",
+      "telugu": "దయచేసి క్రింది ప్రశ్నను స్పష్టంగా మరియు బిగ్గరగా మైక్రోఫోన్‌లోకి చదవండి."
+    }
+  }
+}
