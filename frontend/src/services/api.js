@@ -336,16 +336,30 @@ export const utils = {
 
   /**
    * Get risk level color
-   * @param {string} riskLabel - Risk label
+   * @param {string|Object} riskLabel - Risk label (string or object with english/telugu properties)
    * @returns {string} CSS class name
    */
   getRiskLevelClass(riskLabel) {
-    const normalizedLabel = riskLabel.toLowerCase();
+    if (!riskLabel) return 'risk-medium';
+    
+    // Handle object with english/telugu properties
+    let labelText = '';
+    if (typeof riskLabel === 'object') {
+      labelText = riskLabel.english || riskLabel.telugu || '';
+    } else {
+      labelText = riskLabel;
+    }
+    
+    if (!labelText || typeof labelText !== 'string') {
+      return 'risk-medium';
+    }
+    
+    const normalizedLabel = labelText.toLowerCase();
     if (normalizedLabel.includes('low') || normalizedLabel.includes('తక్కువ')) {
       return 'risk-low';
     } else if (normalizedLabel.includes('medium') || normalizedLabel.includes('మధ్యస్థ')) {
       return 'risk-medium';
-    } else if (normalizedLabel.includes('high') || normalizedLabel.includes('ఉన్నత')) {
+    } else if (normalizedLabel.includes('high') || normalizedLabel.includes('ఉన్నత') || normalizedLabel.includes('అధిక')) {
       return 'risk-high';
     }
     return 'risk-medium';

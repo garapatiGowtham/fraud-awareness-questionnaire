@@ -1,0 +1,743 @@
+/**
+ * AP Cybercrime Department - Official Teller Kiosk Interface
+ * Professional Government-Grade UI Styling
+ * 
+ * ✅ Design Principles:
+ * - Clean, flat design with NO gradients
+ * - Professional navy/grey/white palette
+ * - NO neon colors or glowing effects
+ * - NO flashy animations
+ * - High contrast for accessibility
+ * - Touch-friendly interface
+ * - Government-service aesthetic
+ */
+
+/* ============================================
+   OVERRIDE: Remove All Flashy Elements
+   ============================================ */
+
+/* Remove all gradient backgrounds */
+* {
+  background-image: none !important;
+}
+
+/* Remove all glow effects and complex shadows */
+.official-header,
+.card,
+.question-player,
+.result-main-score,
+.answer-btn,
+.btn {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Remove all animations except essential transitions */
+@keyframes none {
+  0%, 100% { }
+}
+
+.floating-circle,
+.floating-bg,
+.language-globe-icon,
+.sparkle-icon,
+.hero-icon {
+  animation: none !important;
+  filter: none !important;
+}
+
+/* ============================================
+   PROFESSIONAL COLOR OVERRIDES
+   ============================================ */
+
+:root {
+  /* Official Government Blues - NO NEON */
+  --primary-color: #1e40af !important;
+  --primary-dark: #1e3a8a !important;
+  --primary-light: #3b82f6 !important;
+  --primary-subtle: #eff6ff !important;
+  --primary-border: #93c5fd !important;
+  
+  /* Professional Status Colors - MUTED */
+  --success-color: #16a34a !important;
+  --warning-color: #ca8a04 !important;
+  --danger-color: #dc2626 !important;
+  --info-color: #0369a1 !important;
+  
+  /* Grey Scale - HIGH CONTRAST */
+  --grey-50: #f9fafb !important;
+  --grey-100: #f3f4f6 !important;
+  --grey-200: #e5e7eb !important;
+  --grey-300: #d1d5db !important;
+  --grey-400: #9ca3af !important;
+  --grey-500: #6b7280 !important;
+  --grey-600: #4b5563 !important;
+  --grey-700: #374151 !important;
+  --grey-800: #1f2937 !important;
+  --grey-900: #111827 !important;
+  
+  /* Background Colors - LIGHT MODE FOR KIOSK */
+  --background-primary: #ffffff !important;
+  --background-secondary: #f9fafb !important;
+  --background-elevated: #ffffff !important;
+  --background-card: #ffffff !important;
+  --background-subtle: #f3f4f6 !important;
+  --background-hover: #f3f4f6 !important;
+  --background-white: #ffffff !important;
+  --background-grey: #f3f4f6 !important;
+  --background-light: #f9fafb !important;
+  --background-darkest: #111827 !important;
+  --background-dark: #1f2937 !important;
+  
+  /* Text Colors - HIGH CONTRAST */
+  --text-primary: #111827 !important;
+  --text-secondary: #4b5563 !important;
+  --text-tertiary: #6b7280 !important;
+  --text-muted: #9ca3af !important;
+  --text-inverse: #ffffff !important;
+  --text-accent: #1e40af !important;
+  
+  /* Border Colors - SUBTLE */
+  --border-subtle: #e5e7eb !important;
+  --border-medium: #d1d5db !important;
+  --border-strong: #9ca3af !important;
+  --border-accent: #93c5fd !important;
+  --border-light: #e5e7eb !important;
+  --border-color: #d1d5db !important;
+  --border-dark: #9ca3af !important;
+  
+  /* Remove colored backgrounds from dark theme */
+  --background-overlay: transparent !important;
+  --accent-color: #0369a1 !important;
+}
+
+body {
+  background: #ffffff !important;
+  color: #111827 !important;
+}
+
+/* ============================================
+   OFFICIAL HEADER BAR - GOVERNMENT GRADE
+   ============================================ */
+
+.official-header {
+  background: #1f2937 !important;
+  color: #ffffff !important;
+  border-bottom: 3px solid #1e40af !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1) !important;
+  padding: 1rem 0 !important;
+}
+
+.official-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.official-emblem {
+  width: 48px;
+  height: 48px;
+  background: #ffffff !important;
+  border-radius: 4px !important;
+  border: 1px solid #d1d5db !important;
+  padding: 0.5rem;
+  flex-shrink: 0;
+}
+
+.official-department {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff !important;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+
+.official-partner {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #d1d5db !important;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-top: 0.25rem;
+}
+
+/* ============================================
+   PROFESSIONAL CARDS - FLAT DESIGN
+   ============================================ */
+
+.card {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  padding: 2rem !important;
+  margin: 1rem 0 !important;
+}
+
+.question-player {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  padding: 2rem !important;
+}
+
+/* Remove gradient top bar */
+.question-player::before,
+.result-main-score::before,
+.welcome-card::before {
+  display: none !important;
+}
+
+/* ============================================
+   LANGUAGE SELECTOR - PROFESSIONAL
+   ============================================ */
+
+/* Remove decorative floating backgrounds */
+.language-bg-animation,
+.floating-circle,
+.circle-1,
+.circle-2,
+.circle-3 {
+  display: none !important;
+}
+
+.modern-language-selector {
+  background: transparent !important;
+  padding: 2rem !important;
+}
+
+.language-hero-title {
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  color: #111827 !important;
+  background: none !important;
+  -webkit-text-fill-color: #111827 !important;
+  filter: none !important;
+  text-shadow: none !important;
+  margin-bottom: 0.75rem;
+}
+
+.language-hero-subtitle {
+  font-size: 1rem !important;
+  color: #6b7280 !important;
+  font-weight: 400 !important;
+}
+
+/* Remove decorative icons */
+.language-globe-icon,
+.sparkle-icon {
+  display: none !important;
+}
+
+.language-icon-container {
+  margin-bottom: 1rem !important;
+}
+
+/* Simple professional language cards */
+.language-card {
+  background: #ffffff !important;
+  border: 2px solid #d1d5db !important;
+  border-radius: 8px !important;
+  padding: 1.5rem !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+  transition: all 0.15s ease !important;
+  animation: none !important;
+  transform: none !important;
+}
+
+.language-card:hover {
+  border-color: #1e40af !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1) !important;
+  transform: translateY(-1px) !important;
+}
+
+.language-card.selected {
+  border-color: #1e40af !important;
+  background: #eff6ff !important;
+  box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1) !important;
+}
+
+/* Remove gradient backgrounds from cards */
+.card-gradient-bg,
+.card-hover-effect {
+  display: none !important;
+}
+
+.flag-container {
+  background: #f3f4f6 !important;
+  border: 1px solid #e5e7eb !important;
+}
+
+.flag-glow {
+  display: none !important;
+}
+
+.selection-badge {
+  background: #1e40af !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+/* ============================================
+   PROFESSIONAL BUTTONS - NO GRADIENTS
+   ============================================ */
+
+.btn {
+  background: #ffffff !important;
+  color: #111827 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 0.75rem 1.5rem !important;
+  font-weight: 600 !important;
+  transition: all 0.15s ease !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+.btn:hover:not(:disabled) {
+  background: #f9fafb !important;
+  border-color: #9ca3af !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1) !important;
+}
+
+.btn-primary {
+  background: #1e40af !important;
+  color: #ffffff !important;
+  border-color: #1e40af !important;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #1e3a8a !important;
+  border-color: #1e3a8a !important;
+}
+
+.btn-secondary {
+  background: #ffffff !important;
+  color: #374151 !important;
+  border-color: #d1d5db !important;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #f9fafb !important;
+  border-color: #9ca3af !important;
+}
+
+.btn-outline {
+  background: transparent !important;
+  color: #1e40af !important;
+  border: 2px solid #1e40af !important;
+}
+
+.btn-outline:hover:not(:disabled) {
+  background: #eff6ff !important;
+  border-color: #1e3a8a !important;
+}
+
+/* ============================================
+   AUDIO CONTROLS - SIMPLE & PROFESSIONAL
+   ============================================ */
+
+.audio-controls {
+  background: #f9fafb !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 6px !important;
+  padding: 1rem !important;
+}
+
+.audio-btn {
+  background: #ffffff !important;
+  color: #374151 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 0.5rem 1rem !important;
+  min-height: 36px !important;
+  width: auto !important;
+  height: auto !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+.audio-btn:hover:not(:disabled) {
+  background: #1e40af !important;
+  color: #ffffff !important;
+  border-color: #1e40af !important;
+}
+
+.audio-btn.play-btn,
+.audio-btn.resume-btn {
+  background: #16a34a !important;
+  color: #ffffff !important;
+  border-color: #16a34a !important;
+}
+
+.audio-btn.play-btn:hover:not(:disabled),
+.audio-btn.resume-btn:hover:not(:disabled) {
+  background: #15803d !important;
+  border-color: #15803d !important;
+}
+
+.audio-btn.pause-btn,
+.audio-btn.stop-btn {
+  background: #dc2626 !important;
+  color: #ffffff !important;
+  border-color: #dc2626 !important;
+}
+
+.audio-btn.pause-btn:hover:not(:disabled),
+.audio-btn.stop-btn:hover:not(:disabled) {
+  background: #b91c1c !important;
+  border-color: #b91c1c !important;
+}
+
+.audio-btn.replay-btn {
+  background: #0369a1 !important;
+  color: #ffffff !important;
+  border-color: #0369a1 !important;
+}
+
+.audio-btn.replay-btn:hover:not(:disabled) {
+  background: #075985 !important;
+  border-color: #075985 !important;
+}
+
+/* Remove glow effects */
+.audio-btn::before {
+  display: none !important;
+}
+
+/* ============================================
+   ANSWER BUTTONS - FLAT & PROFESSIONAL
+   ============================================ */
+
+.answer-btn {
+  background: #ffffff !important;
+  border: 2px solid #d1d5db !important;
+  border-radius: 8px !important;
+  padding: 1.25rem 1.5rem !important;
+  color: #111827 !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+  transition: all 0.15s ease !important;
+  min-height: 64px !important;
+}
+
+.answer-btn:hover:not(.disabled):not(.audio-playing) {
+  border-color: #1e40af !important;
+  background: #f9fafb !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1) !important;
+}
+
+.answer-btn.success:hover:not(.disabled):not(.audio-playing) {
+  border-color: #16a34a !important;
+  background: #f0fdf4 !important;
+}
+
+.answer-btn.success.selected {
+  background: #16a34a !important;
+  border-color: #16a34a !important;
+  color: #ffffff !important;
+}
+
+.answer-btn.danger:hover:not(.disabled):not(.audio-playing) {
+  border-color: #dc2626 !important;
+  background: #fef2f2 !important;
+}
+
+.answer-btn.danger.selected {
+  background: #dc2626 !important;
+  border-color: #dc2626 !important;
+  color: #ffffff !important;
+}
+
+.answer-btn.warning:hover:not(.disabled):not(.audio-playing) {
+  border-color: #ca8a04 !important;
+  background: #fefce8 !important;
+}
+
+.answer-btn.warning.selected {
+  background: #ca8a04 !important;
+  border-color: #ca8a04 !important;
+  color: #ffffff !important;
+}
+
+/* Remove gradients and glow effects */
+.answer-btn::before {
+  display: none !important;
+}
+
+/* ============================================
+   QUESTION TEXT - SIMPLE & READABLE
+   ============================================ */
+
+.question-text {
+  background: #f9fafb !important;
+  border: 1px solid #e5e7eb !important;
+  border-left: 4px solid #1e40af !important;
+  border-radius: 6px !important;
+  padding: 1.5rem !important;
+  color: #111827 !important;
+  font-size: 1.125rem !important;
+  line-height: 1.75 !important;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+.question-text::before {
+  display: none !important;
+}
+
+.question-number {
+  background: #f3f4f6 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 0.75rem 1rem !important;
+  backdrop-filter: none !important;
+}
+
+/* ============================================
+   PROGRESS BAR - SIMPLE & FLAT
+   ============================================ */
+
+.progress-container,
+.progress-bar-container {
+  background: #e5e7eb !important;
+  border-radius: 8px !important;
+  height: 8px !important;
+  border: none !important;
+  overflow: hidden !important;
+}
+
+.progress-container::before {
+  display: none !important;
+}
+
+.progress-bar,
+.progress-bar-fill {
+  background: #1e40af !important;
+  height: 100% !important;
+  border-radius: 8px !important;
+}
+
+.progress-bar::after {
+  display: none !important;
+}
+
+/* ============================================
+   RESULT VIEW - PROFESSIONAL
+   ============================================ */
+
+.result-view-container {
+  background: #ffffff !important;
+  padding: 2rem !important;
+}
+
+.result-main-score {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  padding: 2rem !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1) !important;
+  backdrop-filter: none !important;
+}
+
+.risk-score {
+  color: #111827 !important;
+  background: none !important;
+  -webkit-text-fill-color: #111827 !important;
+}
+
+.risk-low,
+.risk-low .risk-score {
+  color: #16a34a !important;
+  -webkit-text-fill-color: #16a34a !important;
+}
+
+.risk-medium,
+.risk-medium .risk-score {
+  color: #ca8a04 !important;
+  -webkit-text-fill-color: #ca8a04 !important;
+}
+
+.risk-high,
+.risk-high .risk-score {
+  color: #dc2626 !important;
+  -webkit-text-fill-color: #dc2626 !important;
+}
+
+.result-token,
+.result-interpretation,
+.result-statistics {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  padding: 1.5rem !important;
+  backdrop-filter: none !important;
+}
+
+.token-container {
+  background: #f9fafb !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 6px !important;
+  backdrop-filter: none !important;
+}
+
+.token-value {
+  color: #111827 !important;
+}
+
+.statistic-item {
+  background: #f9fafb !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 6px !important;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+.statistic-value {
+  color: #1e40af !important;
+  background: none !important;
+  -webkit-text-fill-color: #1e40af !important;
+}
+
+/* ============================================
+   FORM ELEMENTS - PROFESSIONAL
+   ============================================ */
+
+.form-input {
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  color: #111827 !important;
+  backdrop-filter: none !important;
+}
+
+.form-input:focus {
+  border-color: #1e40af !important;
+  box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1) !important;
+  background: #ffffff !important;
+  transform: none !important;
+}
+
+.welcome-description,
+.privacy-note {
+  background: #f9fafb !important;
+  border: 1px solid #e5e7eb !important;
+  backdrop-filter: none !important;
+}
+
+/* ============================================
+   REMOVE DECORATIVE ELEMENTS
+   ============================================ */
+
+/* Remove hero icons and decorative elements */
+.hero-icon,
+.welcome-icon {
+  filter: none !important;
+  text-shadow: none !important;
+  animation: none !important;
+}
+
+/* Remove title effects */
+.welcome-title,
+.language-hero-title,
+h1 {
+  text-shadow: none !important;
+  filter: none !important;
+  animation: none !important;
+}
+
+/* Remove all text gradients */
+h1, h2, h3, h4, h5, h6,
+.welcome-title,
+.language-hero-title,
+.question-counter,
+.statistic-value {
+  background: none !important;
+  -webkit-text-fill-color: inherit !important;
+  background-clip: unset !important;
+}
+
+/* ============================================
+   TYPOGRAPHY - CLEAN & READABLE
+   ============================================ */
+
+h1 {
+  color: #111827 !important;
+  font-weight: 700 !important;
+  font-size: 2rem !important;
+}
+
+h2 {
+  color: #111827 !important;
+  font-weight: 700 !important;
+}
+
+h3 {
+  color: #111827 !important;
+  font-weight: 600 !important;
+}
+
+p {
+  color: #4b5563 !important;
+}
+
+/* ============================================
+   FOOTER - PROFESSIONAL
+   ============================================ */
+
+.app-footer {
+  background: #1f2937 !important;
+  border-top: 3px solid #1e40af !important;
+  padding: 1.5rem 0 !important;
+  backdrop-filter: none !important;
+}
+
+.app-footer p {
+  color: #9ca3af !important;
+  margin: 0 !important;
+}
+
+/* ============================================
+   ACCESSIBILITY - HIGH CONTRAST
+   ============================================ */
+
+*:focus-visible {
+  outline: 3px solid #1e40af !important;
+  outline-offset: 2px !important;
+}
+
+/* ============================================
+   RESPONSIVE - MOBILE OPTIMIZATION
+   ============================================ */
+
+@media (max-width: 768px) {
+  .official-header-content {
+    padding: 0 1rem;
+  }
+  
+  .official-department {
+    font-size: 0.875rem;
+  }
+  
+  .card,
+  .question-player {
+    padding: 1.5rem !important;
+  }
+  
+  .answer-btn {
+    padding: 1rem 1.25rem !important;
+    min-height: 56px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .card,
+  .question-player {
+    padding: 1rem !important;
+  }
+  
+  .answer-btn {
+    padding: 0.875rem 1rem !important;
+    min-height: 52px !important;
+  }
+}

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { User, Shield } from 'lucide-react';
+import { User, Phone, Shield } from 'lucide-react';
 import { utils } from '../services/api';
 
 const WelcomeForm = ({ 
@@ -24,7 +24,7 @@ const WelcomeForm = ({
       tokenPlaceholder: 'మీ ప్రత్యేక టోకెన్ నంబర్ నమోదు చేయండి',
       submitButton: 'ప్రారంభించండి',
       privacyNote: 'మీ వ్యక్తిగత సమాచారం సురక్షితంగా ఉంచబడుతుంది',
-      description: 'ఈ ప్రశ్నావళి మీ బ్యాంక్ మోసం అవగాహన స్థాయిని అంచనా వేయడానికి రూపొందించబడింది. దయచేసి అన్ని ప్రశ్నలకు నిజాయితీగా సమాధానం ఇవ్వండి.',
+      description: 'ఈ ప్రశ్నావళి మిమ్మల్ని సైబర్ నేరగాళ్ల నుండి సురక్షితంగా ఉంచడానికి రూపొందించింది. దయచేసి ఈ ప్రశ్నలు చదవండి.',
       errors: {
         nameRequired: 'దయచేసి మీ పేరు నమోదు చేయండి',
         nameInvalid: 'దయచేసి చెల్లుబాటు అయ్యే పేరు నమోదు చేయండి',

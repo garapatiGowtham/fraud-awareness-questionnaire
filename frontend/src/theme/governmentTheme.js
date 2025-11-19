@@ -13,12 +13,12 @@
 export const governmentTheme = {
   // Color Palette - Professional Government Grade
   colors: {
-    // Primary - Navy Blue (Trust & Authority)
+    // Primary - Navy Blue (Trust & Authority) - OFFICIAL KIOSK VERSION
     primary: {
-      main: '#1e3a8a',        // Deep navy blue
-      dark: '#1e293b',        // Darker navy
-      light: '#3b82f6',       // Lighter blue for accents
-      subtle: '#dbeafe',      // Very light blue for backgrounds
+      main: '#1e40af',        // Professional navy blue
+      dark: '#1e3a8a',        // Darker navy for emphasis
+      light: '#3b82f6',       // Lighter blue for hover states
+      subtle: '#eff6ff',      // Very light blue for backgrounds
     },
     
     // Secondary - Grey Scale
@@ -35,12 +35,12 @@ export const governmentTheme = {
       900: '#0f172a',         // Almost black
     },
     
-    // Status Colors - Professional & Muted
+    // Status Colors - Professional & Muted - OFFICIAL TELLER KIOSK
     status: {
-      success: '#059669',     // Professional green
-      warning: '#d97706',     // Professional amber
-      danger: '#dc2626',      // Professional red
-      info: '#0284c7',        // Professional blue
+      success: '#16a34a',     // Government green (less vibrant)
+      warning: '#ca8a04',     // Government amber (muted)
+      danger: '#dc2626',      // Government red (serious)
+      info: '#0369a1',        // Government blue (trustworthy)
     },
     
     // Text Colors - High Contrast

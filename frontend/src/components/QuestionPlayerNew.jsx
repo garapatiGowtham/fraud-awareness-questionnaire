@@ -23,7 +23,7 @@ const QuestionPlayerNew = ({
   
   const tts = useTTS(language);
   const recognitionRef = useRef(null);
-  const matchThreshold = 80; // 80% match required for completion
+  const matchThreshold = 90; // 90% match required for completion
 
   const texts = {
     telugu: {
@@ -81,9 +81,9 @@ const QuestionPlayerNew = ({
     }
   }, [question?.id]);
 
-  // Auto-play reading instruction when question changes
+  // Auto-play reading instruction only for the first question
   useEffect(() => {
-    if (question?.id && tts.isSupported && !hasPlayedInstruction) {
+    if (question?.id === 1 && tts.isSupported && !hasPlayedInstruction) {
       const timer = setTimeout(() => {
         playReadingInstruction();
         setHasPlayedInstruction(true);
