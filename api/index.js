@@ -21,7 +21,7 @@ const connectDB = async () => {
   }
 
   try {
-    const mongoUri = process.env.MONGODB_URI || 'mongodb+srv://sampreeth3217:sampreeth3217@cluster0.s31putp.mongodb.net/fraud-awareness-app?retryWrites=true&w=majority';
+    const mongoUri = process.env.MONGODB_URI ;
     
     await mongoose.connect(mongoUri, {
       useNewUrlParser: true,
